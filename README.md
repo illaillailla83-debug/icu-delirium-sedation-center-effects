@@ -1,6 +1,6 @@
 # ICU delirium: early sedation depth, sedative exposure, and center effects
 
-Analysis code for the manuscript *Early sedation depth, sedative exposure, and center effects in intensive care unit delirium: a post hoc analysis of a multicenter randomized trial*. The primary report of the trial is Park C, et al. J Acute Care Surg. 2026;16:106–18.
+Analysis code for the manuscript *Early sedation depth, sedative exposure, and center effects in intensive care unit delirium: a post hoc analysis of a multicenter randomized trial*.
 
 **Patient-level data are not included.** The de-identified dataset is available from the corresponding author on reasonable request, subject to approval by the participating institutional review boards. The scripts expect the full case-report-form workbook at `data_raw/CRF_full.xlsx`.
 
