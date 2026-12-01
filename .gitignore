@@ -1,0 +1,9 @@
+# patient data and derived outputs are never committed
+data_raw/
+data/
+results/
+figures/
+outputs/
+__pycache__/
+catboost_info/
+*.pkl
